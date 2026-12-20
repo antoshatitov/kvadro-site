@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.DS_Store
+.env
+.env.*
+!.env.example
+*.local
+*.log
+coverage/
+.dev.vars
+.dev.vars.*
+.wrangler/
+.sites-runtime/
+.sites-checkout*/
